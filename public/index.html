@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rensy Lomboy — Automation & Solutions Engineer</title>
+    <meta
+      name="description"
+      content="Rensy Lomboy — Automation & Solutions Engineer. Integrations, APIs, and workflow automation that just work."
+    />
+    <meta name="theme-color" content="#0a0e14" />
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:title" content="Rensy Lomboy — Automation & Solutions Engineer" />
+    <meta
+      property="og:description"
+      content="Integrations, APIs, and workflow automation that just work."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <!-- Animated background grid -->
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- ===================== NAV ===================== -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#top" class="nav__brand">
+          <span class="nav__prompt">&gt;</span> rensy<span class="nav__cursor">_</span>
+        </a>
+        <nav class="nav__links" id="nav-links">
+          <a href="#about">about</a>
+          <a href="#skills">skills</a>
+          <a href="#projects">work</a>
+          <a href="#experience">experience</a>
+          <a href="#contact" class="nav__cta">contact</a>
+        </nav>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ===================== HERO ===================== -->
+      <section class="hero">
+        <div class="hero__inner">
+          <p class="hero__eyebrow">
+            <span class="dot"></span> available for new problems to solve
+          </p>
+          <h1 class="hero__name" id="hero-name">Rensy Lomboy</h1>
+          <p class="hero__role">
+            <span class="hero__role-prompt">role:</span>
+            <span id="hero-role">Automation &amp; Solutions Engineer</span>
+          </p>
+          <p class="hero__tagline" id="hero-tagline">&nbsp;</p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">View my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ABOUT ===================== -->
+      <section class="section" id="about">
+        <div class="section__head">
+          <span class="section__index">01</span>
+          <h2 class="section__title"><span class="section__slash">//</span> about</h2>
+        </div>
+        <div class="about" id="about-body"></div>
+        <p class="about__meta" id="about-location"></p>
+      </section>
+
+      <!-- ===================== SKILLS ===================== -->
+      <section class="section" id="skills">
+        <div class="section__head">
+          <span class="section__index">02</span>
+          <h2 class="section__title"><span class="section__slash">//</span> skills &amp; tools</h2>
+        </div>
+        <div class="skills" id="skills-body"></div>
+      </section>
+
+      <!-- ===================== PROJECTS ===================== -->
+      <section class="section" id="projects">
+        <div class="section__head">
+          <span class="section__index">03</span>
+          <h2 class="section__title"><span class="section__slash">//</span> selected work</h2>
+        </div>
+        <div class="projects" id="projects-body"></div>
+      </section>
+
+      <!-- ===================== EXPERIENCE ===================== -->
+      <section class="section" id="experience">
+        <div class="section__head">
+          <span class="section__index">04</span>
+          <h2 class="section__title"><span class="section__slash">//</span> experience</h2>
+        </div>
+        <div class="timeline" id="experience-body"></div>
+      </section>
+
+      <!-- ===================== CONTACT ===================== -->
+      <section class="section section--contact" id="contact">
+        <div class="section__head">
+          <span class="section__index">05</span>
+          <h2 class="section__title"><span class="section__slash">//</span> contact</h2>
+        </div>
+        <p class="contact__lead">
+          Got a workflow that should run itself? Let's talk.
+        </p>
+        <div class="contact__links" id="contact-body"></div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <p>
+        <span id="footer-name">Rensy Lomboy</span>
+        <span class="footer__dim">— &copy; <span id="footer-year"></span></span>
+      </p>
+      <p class="footer__dim" id="footer-note"></p>
+    </footer>
+
+    <script src="/content.js"></script>
+    <script src="/main.js"></script>
+  </body>
+</html>
